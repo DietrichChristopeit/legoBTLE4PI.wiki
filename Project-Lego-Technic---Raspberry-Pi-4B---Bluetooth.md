@@ -1,5 +1,5 @@
 # Table of Contents
-## 1. Project description
+## [Jump to Project Description](https://github.com/DietrichChristopeit/project-cimino/wiki/Project-Description)
 ### 1.1 Solution approach
 ## 2. Source of Information / Material
 ## 3. Project setup
