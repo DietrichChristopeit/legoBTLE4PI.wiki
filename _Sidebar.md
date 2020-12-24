@@ -1,9 +1,9 @@
 # Table of Contents
 
 ## [1. Project Description](https://github.com/DietrichChristopeit/project-cimino/wiki/Project-Description)
-### 1.1 Solution approach
-### [1.2 Gallery](https://github.com/DietrichChristopeit/project-cimino/wiki/Gallery)
-## 2. Source of Information / Material
+### 1.1 Source of Information / Material
+## 2. Solution approach
+### [2.1 Gallery](https://github.com/DietrichChristopeit/project-cimino/wiki/Gallery)
 ## 3. Project setup
 ### 3.1 HW / Programming Environment
 #### 3.1.1 HW Setup
