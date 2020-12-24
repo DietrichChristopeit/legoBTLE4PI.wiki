@@ -2,6 +2,7 @@
 
 ## [1. Project Description](https://github.com/DietrichChristopeit/project-cimino/wiki/Project-Description)
 ### 1.1 Solution approach
+### [1.2 Gallery](https://github.com/DietrichChristopeit/project-cimino/wiki/Gallery)
 ## 2. Source of Information / Material
 ## 3. Project setup
 ### 3.1 HW / Programming Environment
