@@ -8,7 +8,7 @@
 ### 3.1 HW / Programming Environment
 #### 3.1.1 HW Setup
 #### 3.1.2 Toolchain setup
-## 4. State of knowledge / findings
+## [4. State of knowledge / findings](https://github.com/DietrichChristopeit/project-cimino/wiki/4.-State-of-Knowledge---Findings)
 ### 4.1 Communication Protocol at a glance
 ### 4.2 Connecting the Lego Technics Hub
 #### 4.2.1 Retrieving general information from the Hub
